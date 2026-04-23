@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Préstamos de Tablets"
+version = "1.0.0"
+id = "artifacts/prestamos-tablets"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25048
+
+[services.development]
+run = "pnpm --filter @workspace/prestamos-tablets run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/prestamos-tablets", "run", "build" ]
+publicDir = "artifacts/prestamos-tablets/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25048"
+BASE_PATH = "/"

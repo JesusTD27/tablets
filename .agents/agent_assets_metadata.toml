@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "h4No_T3aQDZCk8Rkwq-l-"
+uri = "file://BASE_DE_DATOS.md"
+type = "text"
+title = "Guía completa — Base de datos, mejoras y migración"
